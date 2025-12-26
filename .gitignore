@@ -1,0 +1,7 @@
+# Fichiers à ignorer
+node_modules/
+.DS_Store
+*.log
+.env
+.vscode/
+*.swp

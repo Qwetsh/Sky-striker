@@ -1,0 +1,19 @@
+{
+  "name": "sky-striker",
+  "version": "1.0.0",
+  "description": "Un jeu de shoot'em up vertical inspiré des jeux arcade des années 1990-2000",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000 || npx http-server"
+  },
+  "keywords": [
+    "game",
+    "shoot-em-up",
+    "arcade",
+    "canvas",
+    "javascript",
+    "html5"
+  ],
+  "author": "Développeur",
+  "license": "MIT"
+}
